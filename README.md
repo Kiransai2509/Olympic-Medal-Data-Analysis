@@ -165,3 +165,32 @@ The project strengthened practical skills in data manipulation, statistical reas
 ---
 
 **Developed using Python, Pandas, NumPy, Matplotlib, Seaborn, and SciPy.**
+## Visualizations
+
+### Athlete Distributions and Medal Analysis
+
+![Athlete distributions](visualizations/athlete_distributions_and_medal_gender.png)
+
+### Participation and Bivariate Analysis
+
+![Participation analysis](visualizations/athlete_participation_and_bivariate_analysis.png)
+
+### Correlation Heatmap
+
+![Correlation heatmap](visualizations/correlation_heatmap.png)
+
+### Age Distribution Across Sports
+
+![Age by sport](visualizations/age_by_top_sports.png)
+
+### Multivariate Analysis
+
+![Feature pairplot](visualizations/athlete_feature_pairplot.png)
+
+### Medal Trends Over Time
+
+![Medal trends](visualizations/medal_trends_over_time.png)
+
+### Sampling Distribution
+
+![Sampling distribution](visualizations/sampling_distribution_mean_age.png)
